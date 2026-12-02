@@ -38,10 +38,8 @@ CFG = dict(
         github="https://github.com/DAKING24",
         linkedin="https://www.linkedin.com/in/King-David-Ajayi",
         x="https://x.com/DAKING24",
-        email="mailto:TODO-your-email@example.com",            # TODO
-        portfolio="https://TODO-your-portfolio.example.com",   # TODO
-        leetcode="https://leetcode.com/u/TODO-leetcode-username",  # TODO
-        dove="https://TODO-dove-tech-services.example.com",    # TODO
+        email="mailto:kingdavidao11@gmail.com",
+        portfolio="https://kingdavidajayi.netlify.app/",
     ),
     # tech logos orbiting the avatar
     orbit=["python", "nextdotjs", "flutter", "docker", "aws", "fastapi", "claude", "react"],
@@ -1630,8 +1628,7 @@ def build_project(i, p):
 #  (12) LINK BUTTONS + FOOTER
 # ========================================================================================
 BUTTONS = [("github", "GitHub", "github", "#F3EEE6"), ("linkedin", "LinkedIn", "linkedin", "#0A66C2"), ("x", "X", "x", "#F3EEE6"),
-           ("email", "Email", "gmail", "#EA4335"), ("portfolio", "Portfolio", "globe", BUTTER), ("leetcode", "LeetCode", "leetcode", "#FFA116"),
-           ("dove", "Dove Tech", "globe", SAGE)]
+           ("email", "Email", "gmail", "#EA4335"), ("portfolio", "Portfolio", "globe", BUTTER)]
 
 
 def build_button(i, key, label, ik, col):
@@ -1664,7 +1661,7 @@ def readme():
     for i, p in enumerate(CFG["projects"]):
         href = p["url"] or f"https://github.com/{u}?tab=repositories"
         proj.append(f'<a href="{href}">{img(f"project-{i + 1}", "49%")}</a>')
-    btn = "".join(f'<a href="{L[k]}">{img(f"link-{k}", "13.4%")}</a>' for k, *_ in BUTTONS)
+    btn = "".join(f'<a href="{L[k]}">{img(f"link-{k}", "18.8%")}</a>' for k, *_ in BUTTONS)
     return f"""<div align="center">
 
 {img("header")}
