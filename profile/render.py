@@ -69,7 +69,7 @@ CFG = dict(
     highlights=[
         ("Government work", "Shipped software for federal government programmes through Hy-Initiative.", "Gov", "#FF8A3D", "gov"),
         ("Assistant CTO to CTO", "Backend lead, then assistant CTO, now the official CTO at Hy-Initiative.", "Leadership", "#FF9EB1", "crown"),
-        ("Client builds", "Side applications for clients delivered under Dove Tech Services.", "Dove Tech", "#8FD694", "brief"),
+        ("Client builds", "Side applications built and delivered for freelance clients.", "Freelance", "#8FD694", "brief"),
         ("Creative burst", "A year of shipping ideas: AI assistants, RPG apps, redesigns and more.", "Side projects", "#FFD45C", "spark"),
     ],
 )
@@ -810,7 +810,7 @@ CHAT = [
     ("q", "who dis?"),
     ("a", "King David Ajayi. Backend engineer in Abuja. I build APIs, AI features and the occasional app that actually ships."),
     ("q", "so what's the day job?"),
-    ("a", "CTO at Hy-Initiative, full-stack at Cashir, plus client builds through Dove Tech Services. Sleep is a stretch goal."),
+    ("a", "CTO at Hy-Initiative, full-stack at Cashir, plus freelance client builds on the side. Sleep is a stretch goal."),
     ("q", "what do you build with?"),
     ("a", "Python first (FastAPI, Django), Next.js up front, Docker and AWS underneath. Mobile means Flutter, because I'm an Android guy."),
     ("q", "what are you into lately?"),
