@@ -1,0 +1,10 @@
+# Workflow (GitHub Action) only needs these two:
+requests
+beautifulsoup4
+
+# Local-only, for prepping the portrait (scripts/prep_photo.py):
+pillow
+numpy
+opencv-python
+rembg
+onnxruntime

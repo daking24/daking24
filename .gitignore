@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+_private_source/
+*-prepped.png
+*.jpg
+*.jpeg
