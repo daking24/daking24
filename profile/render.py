@@ -810,7 +810,7 @@ CHAT = [
     ("q", "who dis?"),
     ("a", "King David Ajayi. Backend engineer in Abuja. I build APIs, AI features and the occasional app that actually ships."),
     ("q", "so what's the day job?"),
-    ("a", "CTO at Hy-Initiative, full-stack at Cashir, plus freelance client builds on the side. Sleep is a stretch goal."),
+    ("a", "Software engineer. I build the stuff behind the app you're using right now. Ask me what breaks first and I'll talk for an hour"),
     ("q", "what do you build with?"),
     ("a", "Python first (FastAPI, Django), Next.js up front, Docker and AWS underneath. Mobile means Flutter, because I'm an Android guy."),
     ("q", "what are you into lately?"),
